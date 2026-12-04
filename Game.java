@@ -52,14 +52,17 @@ public class Game {
     }
 
     public void rate(double rating) {
+        // Set the rating to the number entered
         this.rating = rating;
     }
 
     public void startSession() {
+        // Print that the game is starting
         System.out.println("Starting " + title);
     }
 
     public void displayInfo() {
+        // Show the title, characters and rating
         System.out.println(title + " - " + characterNames);
         System.out.println("Rating: " + rating);
     }
@@ -68,6 +71,9 @@ public class Game {
     }
 
     public boolean equals(Object obj) {
+        // Check if the other object is a game
+        // If not, return false
+        // Check if both titles are the same
         if (!(obj instanceof Game)) {
             return false;
         }

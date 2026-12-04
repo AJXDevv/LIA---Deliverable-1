@@ -25,6 +25,7 @@ public class MultiplayerGame extends Game {
     }
 
     public void joinGame() {
+        // Print that the player is joining the game
         System.out.println("Joining " + getTitle());
     }
 

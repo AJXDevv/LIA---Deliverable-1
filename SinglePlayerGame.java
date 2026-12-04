@@ -25,6 +25,7 @@ public class SinglePlayerGame extends Game {
     }
 
     public void playStory() {
+        // If story mode is on, print the story name
         if (storyMode) {
             System.out.println(storyName);
         }
