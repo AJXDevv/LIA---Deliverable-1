@@ -4,6 +4,36 @@ public class Main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         GameLibrary library = new GameLibrary();
+        Game game1 = new SinglePlayerGame("God of War", "Kratos", "Ragnarok", true);
+        game1.setGenre(Genre.ACTION);
+        game1.setAgeRating(AgeRating.AGE_18_PLUS);
+        game1.rate(4.8);
+        library.addGame(game1);
+
+        Game game2 = new SinglePlayerGame("Uncharted 4", "Nathan Drake", "A Thief's End", true);
+        game2.setGenre(Genre.ADVENTURE);
+        game2.setAgeRating(AgeRating.AGE_15_PLUS);
+        game2.rate(4.7);
+        library.addGame(game2);
+
+        Game game3 = new MultiplayerGame("Rocket League", "Cars", 8, true);
+        game3.setGenre(Genre.SPORTS);
+        game3.setAgeRating(AgeRating.AGE_10_PLUS);
+        game3.rate(4.5);
+        library.addGame(game3);
+
+        Game game4 = new MultiplayerGame("Mario Kart 8 Deluxe", "Mario, Luigi", 12, true);
+        game4.setGenre(Genre.RACING);
+        game4.setAgeRating(AgeRating.AGE_10_PLUS);
+        game4.rate(4.6);
+        library.addGame(game4);
+
+        Game game5 = new MultiplayerGame("Fortnite", "Jonesy", 100, true);
+        game5.setGenre(Genre.ACTION);
+        game5.setAgeRating(AgeRating.AGE_15_PLUS);
+        game5.rate(4.2);
+        library.addGame(game5);
+
         int choice = -1;
 
         while (choice != 0) {
