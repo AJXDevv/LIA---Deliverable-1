@@ -51,6 +51,7 @@ public class Main {
             System.out.print("Enter your choice: ");
 
             if (!input.hasNextInt()) {
+                System.out.println("Invalid choice.");
                 input.nextLine();
                 continue;
             }
@@ -103,7 +104,11 @@ public class Main {
                             double rating = input.nextDouble();
                             if (rating >= 0 && rating <= 5) {
                                 game.rate(rating);
+                            } else {
+                                System.out.println("Invalid rating.");
                             }
+                        } else {
+                            System.out.println("Invalid rating.");
                         }
                         input.nextLine();
                     } else {
@@ -113,6 +118,10 @@ public class Main {
                 case 7:
                     System.out.print("Enter title: ");
                     String title = input.nextLine();
+                    if (title.trim().isEmpty()) {
+                        System.out.println("Invalid title.");
+                        break;
+                    }
                     System.out.print("Enter characters: ");
                     String characters = input.nextLine();
                     library.addGame(new Game(title, characters));
